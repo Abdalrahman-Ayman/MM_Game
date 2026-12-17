@@ -15,6 +15,20 @@ namespace MM_Game
         public Form1()
         {
             InitializeComponent();
+            this.Paint += Form1_Paint;
+            this.Load += Form1_Load;
+        }
+        private void Form1_Paint(object sender, PaintEventArgs e)
+        {
+            DrawScene();
+        }
+        private void Form1_Load(object sender, EventArgs e)
+        {
+        }
+        void DrawScene()
+        {
+            Graphics g = this.CreateGraphics();
+            g.Clear(Color.Black);
         }
     }
 }
